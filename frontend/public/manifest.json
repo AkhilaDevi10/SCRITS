@@ -1,0 +1,24 @@
+{
+  "short_name": "SCITRS",
+  "name": "SCITRS - Smart Community Issue Tracking & Resolution System",
+  "description": "Report, track, and resolve civic community issues in real time.",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#0F2942",
+  "background_color": "#FFFFFF"
+}

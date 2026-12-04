@@ -1,0 +1,8 @@
+node_modules/
+frontend/build/
+backend/target/
+backend/uploads/
+.env
+frontend/.env
+backend/.env
+*.log
